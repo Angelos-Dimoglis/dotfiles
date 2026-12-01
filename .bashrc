@@ -67,6 +67,8 @@ add_to_path () {
 add_to_path "$XDG_DATA_HOME/cargo/bin"
 add_to_path "$HOME/Downloads/idea-IU-252.25557.131/bin"
 add_to_path "$HOME/Desktop/programming/bash/"
+add_to_path "$HOME/Downloads/factorio/bin/x64/"
+add_to_path "$HOME/.local/bin/"
 
 export PATH
 
@@ -106,7 +108,8 @@ if ! shopt -oq posix; then
         . /usr/share/bash-completion/bash_completion
     elif [ -f /etc/bash_completion ]; then
         . /etc/bash_completion
-    fi fi
+    fi
+fi
 
 ### TEMP PROMPT ###
 
@@ -122,3 +125,7 @@ for file in \
 do
     [ -f "$file" ] && . "$file"
 done
+
+if command -v tmux >/dev/null 2>&1 && [ -z "$TMUX" ] && [ -n "$PS1" ]; then
+  tmux new-session -A -s term
+fi
