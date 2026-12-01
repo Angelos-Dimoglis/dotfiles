@@ -1,0 +1,13 @@
+---
+
+- name: post-install
+  hosts: localhost
+  connection: local
+  become: true
+
+  tasks:
+    - name:
+    - name:
+    - name:
+    - name:
+    - name:
