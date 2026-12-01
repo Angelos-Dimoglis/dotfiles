@@ -257,6 +257,12 @@ workspace 1 output $monitor_laptop
 workspace 2 output $monitor_external
 workspace 3 output $monitor_external
 
+# 2 -> terminal
+# 3 -> brave
+# 4 -> work/etc
+# 5 -> thunderbird
+# 6 -> keepassxc
+
 exec --no-startup-id i3-msg 'workspace 2; exec alacritty'
 exec --no-startup-id sh -c "sleep 1"
 exec --no-startup-id i3-msg 'workspace 3; exec brave'
