@@ -47,8 +47,7 @@ qssh () {
 
     choice=$(
         grep "^Host" "$HOME/.ssh/config" | \
-        grep -v -E "\*|github.com" | \
-        grep -v -E "\*|gitlab.csd.uoc.gr" | \
+        grep -v -E "\*|github.com|gitlab.csd.uoc.gr" | \
         cut -d' ' -f2- | tr " " "\n" | sort | \
         fzf --layout=reverse --border
     ) || return
