@@ -21,10 +21,9 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 
-# TODO: redirect kubernetes and ansible config and cache files
+# TODO: redirect kubernetes, ansible config and cache files
 
 ## CONFIG ##
-
 # FIX: ~/.npm/_logs/ was generated, I haven't found how to redirect it
 export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME/npm/npmrc"
 export GIT_CONFIG="$XDG_CONFIG_HOME/git/config"
@@ -46,7 +45,6 @@ export GOPATH="$XDG_DATA_HOME/go"
 export PYTHON_HISTORY="$XDG_STATE_HOME/python_history"
 
 ## RUNTIME ##
-
 #export XAUTHORITY="$HOME/.Xauthority"
 
 ### PATH ###
