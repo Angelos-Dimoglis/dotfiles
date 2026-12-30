@@ -4,7 +4,11 @@
     <h1>Dotfiles</h1>
 </div>
 
+<div align="center">
+
 [About](#about-this-repository) | [Overview](#programs-overview) | [Contributing](#contributing)
+
+</div>
 
 ![image_of_rice](../screenshots/desktop_2025-08-10.png)
 
