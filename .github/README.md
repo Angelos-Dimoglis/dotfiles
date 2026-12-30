@@ -4,9 +4,7 @@
     <h1>Dotfiles</h1>
 </div>
 
-<!-- single line of <link> bullet <link> bullet <link>
-instead of table of contents
--->
+[About](#about-this-repository) | [Overview](#programs-overview) | [Contributing](#contributing)
 
 ![image_of_rice](../screenshots/desktop_2025-08-10.png)
 
@@ -23,7 +21,7 @@ instead of table of contents
 The purpose of this repository is to house my personal configurations of the 
 software I use. In the following sections I will describe the **values** of 
 engineering and the **goals** of this project.
-<!-- move the bit about goals down -->
+<!-- TODO: move the bit about goals down -->
 
 <!--
 // TODO: write about the workflow of the setup, vim, i3 etc (keyboard-centric)
@@ -32,7 +30,7 @@ and why we use keyboards and no mouse
 also add a bullet list of notable features
 -->
 
-<!-- why should I care section -->
+<!-- TODO: why should I care section -->
 
 ### Clean Code Principles
 
@@ -90,7 +88,7 @@ an automation tool used in the industry.
 
 I have separated the user-land software I use into categories:
 
-<!-- add kubernetes config -->
+<!-- TODO: add kubernetes config -->
 * **General**: general info about my system that doesn't belong to other
 categories
 * **Interface**: everything related with the UI
@@ -146,7 +144,7 @@ categories
 
 Currently not documented (they will be included in ansible tasks)
 
-<!--
+<!-- TODO:
 
 ## Key Bindings
 
@@ -198,5 +196,7 @@ Make sure to read the [license](../LICENSE)
 * break up i3 config to smaller modules
 * change stow target to root so you can track ssh config, and scripts
 * decrypt disk at login time
+* fix zathura scroll speed
+* system tray lock fails
 
 [Back to top](#Dotfiles)
